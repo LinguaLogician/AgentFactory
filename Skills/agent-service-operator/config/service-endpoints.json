@@ -1,0 +1,25 @@
+{
+  "mcp": {
+    "url": "http://127.0.0.1:8000/mcp",
+    "headers": {
+      "X-Client-Name": "agent-service-operator"
+    },
+    "trust_env": false,
+    "timeout_seconds": 30
+  },
+  "a2a": {
+    "base_url": "http://127.0.0.1:8010",
+    "timeout_seconds": 120,
+    "agents": {
+      "orchestrator": "/agents/orchestrator",
+      "intake": "/agents/intake",
+      "market": "/agents/market",
+      "inventory": "/agents/inventory",
+      "pricing": "/agents/pricing",
+      "logistics": "/agents/logistics",
+      "compliance": "/agents/compliance",
+      "risk": "/agents/risk",
+      "content": "/agents/content"
+    }
+  }
+}

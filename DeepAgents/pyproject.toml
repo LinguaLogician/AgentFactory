@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "deepagents-scenarios"
+version = "0.1.0"
+description = "Practical Deep Agents scenarios with real API tools"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "deepagents>=0.6.3,<0.7.0",
+  "langchain[openai]>=1.0.0",
+  "langchain-openai>=1.0.0",
+  "langgraph>=1.0.0",
+  "python-dotenv>=1.0.1",
+  "requests>=2.32.3",
+  "rich>=13.7.1",
+  "pydantic>=2.8.2",
+]
+
+[project.scripts]
+deepagents-run = "deepagents_workshop.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

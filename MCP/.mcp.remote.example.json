@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "demo-tools": {
+      "transport": "streamable-http",
+      "url": "http://YOUR_REMOTE_SERVER_IP:8000/mcp",
+      "headers": {
+        "X-Client-Name": "MCPDemoHost"
+      },
+      "trust_env": false,
+      "timeout": 30
+    }
+  }
+}

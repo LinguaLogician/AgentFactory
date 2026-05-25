@@ -1,0 +1,46 @@
+{
+  "region_centers": {
+    "north america": {"lat": 39.8283, "lon": -98.5795},
+    "europe": {"lat": 50.1109, "lon": 8.6821},
+    "asia": {"lat": 31.2304, "lon": 121.4737},
+    "global": {"lat": 20.0, "lon": 0.0}
+  },
+  "warehouses": [
+    {
+      "id": "SFO-01",
+      "name": "San Francisco fulfillment node",
+      "region": "north america",
+      "lat": 37.7749,
+      "lon": -122.4194,
+      "daily_capacity": 650,
+      "handling_cost": 3.8
+    },
+    {
+      "id": "DFW-02",
+      "name": "Dallas central node",
+      "region": "north america",
+      "lat": 32.7767,
+      "lon": -96.7970,
+      "daily_capacity": 1250,
+      "handling_cost": 3.1
+    },
+    {
+      "id": "FRA-01",
+      "name": "Frankfurt EU node",
+      "region": "europe",
+      "lat": 50.1109,
+      "lon": 8.6821,
+      "daily_capacity": 900,
+      "handling_cost": 4.2
+    },
+    {
+      "id": "SIN-01",
+      "name": "Singapore APAC node",
+      "region": "asia",
+      "lat": 1.3521,
+      "lon": 103.8198,
+      "daily_capacity": 700,
+      "handling_cost": 3.9
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+.env
+.pythonlibs/
+__pycache__/
+*.py[cod]

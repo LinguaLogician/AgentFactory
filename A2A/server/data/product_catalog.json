@@ -1,0 +1,52 @@
+[
+  {
+    "sku": "HW-SENSOR-KIT",
+    "name": "Edge telemetry sensor kit",
+    "tags": ["iot", "sensor", "hardware", "edge", "telemetry"],
+    "unit_cost": 42.0,
+    "suggested_price": 89.0,
+    "available_units": 1800,
+    "supplier_lead_days": 12,
+    "quality_hold_units": 120
+  },
+  {
+    "sku": "SW-ANALYTICS-PRO",
+    "name": "Analytics Pro annual license",
+    "tags": ["analytics", "software", "dashboard", "saas", "pro"],
+    "unit_cost": 18.0,
+    "suggested_price": 149.0,
+    "available_units": 10000,
+    "supplier_lead_days": 0,
+    "quality_hold_units": 0
+  },
+  {
+    "sku": "AI-SUPPORT-ADDON",
+    "name": "AI support automation add-on",
+    "tags": ["ai", "support", "automation", "agent", "workflow"],
+    "unit_cost": 9.5,
+    "suggested_price": 39.0,
+    "available_units": 6000,
+    "supplier_lead_days": 0,
+    "quality_hold_units": 0
+  },
+  {
+    "sku": "PROSERV-ONBOARD",
+    "name": "Enterprise onboarding package",
+    "tags": ["enterprise", "services", "onboarding", "consulting"],
+    "unit_cost": 620.0,
+    "suggested_price": 1800.0,
+    "available_units": 80,
+    "supplier_lead_days": 5,
+    "quality_hold_units": 0
+  },
+  {
+    "sku": "SEC-COMPLIANCE-PACK",
+    "name": "Security compliance evidence pack",
+    "tags": ["security", "compliance", "gdpr", "soc2", "enterprise"],
+    "unit_cost": 76.0,
+    "suggested_price": 299.0,
+    "available_units": 400,
+    "supplier_lead_days": 3,
+    "quality_hold_units": 15
+  }
+]

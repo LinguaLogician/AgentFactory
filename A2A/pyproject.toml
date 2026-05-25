@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "a2a-multi-agent"
+version = "0.1.0"
+description = "A real A2A multi-agent application with LLM planning."
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+a2a-server = "server.server:main"
+a2a-client = "client.client:main"
+a2a-run-once = "client.run_once:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["client*", "common*", "server*"]
+exclude = [".pythonlibs*"]
+
+[tool.setuptools.package-data]
+server = ["data/*.json"]

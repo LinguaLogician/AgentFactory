@@ -1,0 +1,34 @@
+[
+  {
+    "id": "privacy-eu",
+    "title": "EU privacy review",
+    "regions": ["europe"],
+    "keywords": ["ai", "analytics", "personal data", "user behavior", "support"],
+    "severity": "high",
+    "requirement": "Complete DPIA, document retention period, and verify DPA coverage before EU launch."
+  },
+  {
+    "id": "export-hardware",
+    "title": "Hardware export screening",
+    "regions": ["global", "north america", "europe", "asia"],
+    "keywords": ["hardware", "sensor", "edge", "telemetry"],
+    "severity": "medium",
+    "requirement": "Screen device components and destination countries for export restrictions."
+  },
+  {
+    "id": "security-enterprise",
+    "title": "Enterprise security evidence",
+    "regions": ["global", "north america", "europe", "asia"],
+    "keywords": ["enterprise", "security", "compliance", "automation", "agent"],
+    "severity": "medium",
+    "requirement": "Attach SOC 2 summary, data flow diagram, subprocessors, and incident response contact."
+  },
+  {
+    "id": "marketing-claims",
+    "title": "Marketing claim substantiation",
+    "regions": ["global", "north america", "europe", "asia"],
+    "keywords": ["guarantee", "best", "saves", "reduces", "automation"],
+    "severity": "low",
+    "requirement": "Keep performance claims measurable and backed by source evidence."
+  }
+]
