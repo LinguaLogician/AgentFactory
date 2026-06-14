@@ -1,0 +1,4 @@
+interface:
+  display_name: "LLM数据研究"
+  short_description: "规划数据探索、假设验证、SQL草案和洞察报告。"
+  default_prompt: "请使用该Skill完成一次带LLM参与的数据研究任务。"

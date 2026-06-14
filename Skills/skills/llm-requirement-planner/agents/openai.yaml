@@ -1,0 +1,4 @@
+interface:
+  display_name: "LLM需求规划"
+  short_description: "把模糊业务目标拆解为可执行需求、里程碑和验证计划。"
+  default_prompt: "请使用该Skill将复杂业务目标规划为可执行需求方案。"

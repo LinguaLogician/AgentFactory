@@ -1,0 +1,4 @@
+interface:
+  display_name: "LLM故障指挥"
+  short_description: "基于日志、指标和变更线索规划故障排查、止血和复盘。"
+  default_prompt: "请使用该Skill组织一次复杂线上故障排查。"

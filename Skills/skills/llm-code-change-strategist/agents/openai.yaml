@@ -1,0 +1,4 @@
+interface:
+  display_name: "LLM代码变更策划"
+  short_description: "为复杂代码改造规划影响面、实施步骤和测试策略。"
+  default_prompt: "请使用该Skill规划一个复杂代码变更任务。"
