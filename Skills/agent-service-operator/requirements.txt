@@ -1,4 +1,0 @@
-a2a-sdk[http-server]==1.0.3
-httpx>=0.28.1
-mcp[cli]>=1.27.1
-python-dotenv>=1.0.1

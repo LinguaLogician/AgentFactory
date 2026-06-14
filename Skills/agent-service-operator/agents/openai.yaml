@@ -1,4 +1,0 @@
-interface:
-  display_name: "Agent Service Operator"
-  short_description: "Operate local agent services through real MCP and A2A calls."
-  default_prompt: "Use local MCP and A2A endpoints to inspect service health, list tools, call tools, and send agent requests."
